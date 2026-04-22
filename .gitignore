@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment configurations
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# ML Models (Optional: un-comment if your model gets large, but for now our 50kb pkl is okay to push)
+# models/*.pkl
+
+# OS Files
+.DS_Store
+Thumbs.db

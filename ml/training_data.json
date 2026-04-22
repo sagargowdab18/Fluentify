@@ -1,0 +1,50 @@
+[
+  {"text": "Hi", "intent": "greeting"},
+  {"text": "Hello", "intent": "greeting"},
+  {"text": "Hey there", "intent": "greeting"},
+  {"text": "Good morning", "intent": "greeting"},
+  {"text": "Good evening", "intent": "greeting"},
+  {"text": "Hi, how are you?", "intent": "greeting"},
+  {"text": "Hello! Nice to meet you", "intent": "greeting"},
+
+  {"text": "Bye", "intent": "farewell"},
+  {"text": "Goodbye", "intent": "farewell"},
+  {"text": "See you later", "intent": "farewell"},
+  {"text": "Talk to you later", "intent": "farewell"},
+  {"text": "I have to go now", "intent": "farewell"},
+  {"text": "Thanks, bye!", "intent": "farewell"},
+  {"text": "Good night", "intent": "farewell"},
+
+  {"text": "Let's just talk", "intent": "casual_chat"},
+  {"text": "Can we have a conversation?", "intent": "casual_chat"},
+  {"text": "I want to practice speaking", "intent": "casual_chat"},
+  {"text": "Tell me something interesting", "intent": "casual_chat"},
+  {"text": "I went to a restaurant yesterday", "intent": "casual_chat"},
+
+  {"text": "Can you check my grammar?", "intent": "grammar_check"},
+  {"text": "Is this sentence correct?", "intent": "grammar_check"},
+  {"text": "Please fix my English", "intent": "grammar_check"},
+  {"text": "What's wrong with this sentence?", "intent": "grammar_check"},
+  {"text": "Check this: I goes to school", "intent": "grammar_check"},
+  {"text": "Correct my grammar please", "intent": "grammar_check"},
+
+  {"text": "Start an interview", "intent": "interview_start"},
+  {"text": "I want to practice interviews", "intent": "interview_start"},
+  {"text": "Let's do a mock interview", "intent": "interview_start"},
+  {"text": "Can you interview me?", "intent": "interview_start"},
+
+  {"text": "My strength is teamwork", "intent": "interview_answer"},
+  {"text": "I have 3 years of experience in marketing", "intent": "interview_answer"},
+  {"text": "I left my last job because I wanted growth", "intent": "interview_answer"},
+  {"text": "My biggest weakness is overthinking", "intent": "interview_answer"},
+
+  {"text": "Switch to interview mode", "intent": "mode_switch"},
+  {"text": "Change to casual mode", "intent": "mode_switch"},
+  {"text": "Go to interview mode", "intent": "mode_switch"},
+  {"text": "Switch mode", "intent": "mode_switch"},
+
+  {"text": "Help", "intent": "help"},
+  {"text": "What can you do?", "intent": "help"},
+  {"text": "How does this work?", "intent": "help"},
+  {"text": "What commands do you have?", "intent": "help"}
+]
